@@ -34,5 +34,4 @@ To look for the additions, seek comments started with "!!!"
 1. Add Title Screen
 
 ## What's next?
-
-new goal = whoami ahahahahaha
+that's all
